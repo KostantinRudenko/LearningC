@@ -1,0 +1,13 @@
+Hey, I'm Keecentin
+I'm an embedded developer, however I don't know C perfectly or nearly this way.
+
+Why did I decide to start learning? I like math and I'm a little bored so I've started learning how to make ascii animations.
+I have been trying to make lines with formulas, printf and ncurses. Exactly at that moment, I decided that I need to learn C better.
+
+In this repo I am going to write my successions and thoughts.
+
+Let it be the first note (all I write on paper or in .txt files from my mind is called notes by me)
+
+it's 12 dec 2026, I study at lyceum and in the next year I am going to be a student at the polytechnic.
+
+My aim is to know C in advanced level.
