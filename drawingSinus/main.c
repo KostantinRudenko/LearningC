@@ -1,4 +1,5 @@
 #include "stdio.h"
+#include <unistd.h>
 #include "math.h"
 
 #define W 80
@@ -52,8 +53,8 @@ void addLine1(const int plusX, const double k, const int b) {
 void addSin(const int f) {
       int startY = H/2;
       for (int x = 0; x < W*5; x+=5) {
-            int angle = ( (x+f)*PI/180 );
-            int y = (int)( round( sin(x*PI/180)*5 ) );
+            double angle = ( x*PI/180 + f );
+            int y = (int)( round( sin(angle)*5 ) );
             grid[startY-y][x/5+1] = dot;
             //printf("x = %d; y = %d\n", x, y);
       }
@@ -69,13 +70,14 @@ void printGrid() {
 }
 
 int main (void) {
-      // for (int i = 0; i < STEPS; i++) {
+      for (int i = 0; i < STEPS; i++) {
             printf("\033[2J\033[H");
             clear();
             addCoordLines();
             //addLine1(-3, 0.5, 1);
-            addSin(0);
+            addSin(i);
             printGrid();
-      // }
+            usleep(0.15 * 1000000);
+      }
       return 0;
 }
